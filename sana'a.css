@@ -1,0 +1,45 @@
+body{
+    font-family: Arial,sans-serif ;
+    background-color: #e2e0da;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+h1{
+    color:rgb(48, 40, 119);
+    font-size: 36px;
+    text-shadow: 2px 2px 4px rgba(0,0, 0,0.1);
+    margin: 20px auto ;
+    display: block;
+}
+
+p{
+    color:#5b5e61;
+    font-size: 20px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+    
+}
+.highlight{
+background-color: #f8f1e5;
+padding: 15px;
+border-right: 5px solid #e67e22 ;
+margin: 30px auto;
+max-width: 800px ;
+}
+button{
+    background-color:green;
+    color: azure;
+    padding: 10px;
+}
+
+.sanaa-img{
+    width: 200px;
+    max-width: 500px ;
+    border-radius: 10px ;
+    box-shadow: 0 4px 8px rgba(0,0, 0,0.2);
+    margin: 20px auto;
+    display: block;
+}
